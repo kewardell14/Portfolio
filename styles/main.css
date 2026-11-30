@@ -15,6 +15,7 @@
 @import url("04_components/forms.css") layer(components);
 @import url("04_components/buttons.css") layer(components);
 @import url("04_components/components.css") layer(components);
+@import url("04_components/carousel.css") layer(components);
 
 @import url("05_specifics/home.css") layer(specifics);
 @import url("05_specifics/about.css") layer(specifics);

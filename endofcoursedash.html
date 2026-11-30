@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>End of Course Dashboard</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="js/nav.js" type="module"></script>
+    <script src="js/carousel.js" type="module"></script>
+    <link rel="icon" type="image/x-icon" href="images/cyan-logo.png">
+</head>
+
+<body class="theme-default">
+    <header>
+        <a id="logo_link" href="index.html">
+            <img class="logo" src="images/logo-white.png" alt="Portfolio Logo">
+        </a>
+
+        <!-- Original nav kept for desktop -->
+        <nav>
+            <div class="dropdown">
+                <button class="dropbtn">Branding</button>
+                <div class="dropdown-content">
+                    <a href="mammoth.html">The Mammoth Site</a>
+                    <a href="identitypackage.html">Identity Package</a>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <button class="dropbtn">Packaging</button>
+                <div class="dropdown-content">
+                    <a href="kronksubscription.html">Kronk's Kitchen Collection</a>
+                    <a href="icecreamsandwiches.html">Ice Cream Sandwiches</a>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <button class="dropbtn">UX/UI</button>
+                <div class="dropdown-content">
+                    <a href="https://katelynwardellportfolio.framer.website/facultyhub" targt="_blank">Faculty Hub</a>
+                    <a href="https://katelynwardellportfolio.framer.website/endofcoursesurvey" target="_blank">Faculty
+                        EOC Dashboard</a>
+                    <a href="https://katelynwardellportfolio.framer.website/mother3" target="_blank">Mother 3</a>
+                </div>
+            </div>
+
+            <!--
+            <div class="dropdown">
+                <button class="dropbtn">Miscellaneous</button>
+                <div class="dropdown-content">
+                    <a href="outlet.html">Outlet Publication</a>
+                    <a href="hamlet.html">Hamlet Book Covers</a>
+                    <a href="gcbooklet.html">General Conference Booklet</a>
+                </div>
+            </div>-->
+
+            <a href="about.html">About</a>
+        </nav>
+
+        <!-- Menu button for mobile -->
+        <button id="menu-btn">☰</button>
+    </header>
+
+    <!-- Slide menu -->
+    <div id="side-menu">
+        <a href="index.html">Home</a>
+
+        <!-- Branding category -->
+        <div class="menu-category">
+            <button class="category-btn">Branding</button>
+            <div class="category-links">
+                <a href="mammoth.html">The Mammoth Site</a>
+                <a href="identitypackage.html">Identity Package</a>
+            </div>
+        </div>
+
+        <!-- Packaging category -->
+        <div class="menu-category">
+            <button class="category-btn">Packaging</button>
+            <div class="category-links">
+                <a href="kronksubscription.html">Kronk's Kitchen Collection</a>
+                <a href="icecreamsandwiches.html">Ice Cream Sandwiches</a>
+            </div>
+        </div>
+
+        <div class="menu-category">
+            <button class="category-btn">UX/UI</button>
+            <div class="category-links">
+                <a href="https://katelynwardellportfolio.framer.website/facultyhub" targt="_blank">Faculty Hub</a>
+                <a href="https://katelynwardellportfolio.framer.website/endofcoursesurvey" target="_blank">Faculty
+                    EOC Dashboard</a>
+                <a href="https://katelynwardellportfolio.framer.website/mother3" target="_blank">Mother 3</a>
+            </div>
+        </div>
+
+        <!-- Booklets category -->
+        <!--<div class="menu-category">
+            <button class="category-btn">Miscellaneous</button>
+            <div class="category-links">
+                <a href="outlet.html">Outlet Publication</a>
+                <a href="hamlet.html">Hamlet Book Covers</a>
+                <a href="gcbooklet.html">General Conference Booklet</a>
+            </div>
+        </div>-->
+
+        <a href="about.html">About</a>
+    </div>
+
+    <!-- Dark overlay -->
+    <div id="menu-overlay"></div>
+
+    <main class="project-page">
+        <section class="project-hero">
+            <img src="images/most_wanted/hero_image.jpg" alt="Header Image Here">
+        </section>
+        <h1>A Navigation in Focus?</h1>
+        <p>Teachers Despise Checking Their Results Almost As Much As Students Do</p>
+        <section class="overviewtext">
+            <section class="description">
+                <h3>Project Overview</h3>
+                <p>
+                    Description of project here.
+                </p>
+                <h3>Project Scope</h3>
+                <ul>
+                    <li>Item here</li>
+                </ul>
+            </section>
+            <section class="clientanddisciplines">
+                <h3>UX Case Study</h3>
+                <h3>Client: </h3>
+                <p>BYU-Idaho</p>
+                <h3>Disciplines: </h3>
+                <p>Packaging, Branding, Print</p>
+            </section>
+        </section>
+        <section class="project-work">
+            <!--<section class="text-container">
+                <div id="heading">
+                    <h1>Audience Here</h1>
+                </div>
+                <div id="description">
+                    <p>Description of audience probably.</p>
+                </div>
+            </section>--> <!-- Audience should be introduced as you go. Do more brand applications instead. -->
+            <section class="summary">
+                <h2>Background</h2>
+                <p>BYU-Idaho has conducted many course evaluation surveys, giving the teachers a chance to see feedback
+                    from students. The survey has recently been redesigned, as well as the dashboard for the site
+                    displaying
+                    that data. Many faculty struggled to locate their end-of-course survey results using this current
+                    navigation because there were dashes in place of data due to the fact that they hadn’t selected
+                    anything
+                    in the navigation. Since most teachers only focused on the dashes and overlooked the filters in the
+                    navigation, teachers believed their site was broken, leaving many teachers unable to view their
+                    data.<br><br>The development team added red text above the navigation filters in hope that this
+                    would
+                    encourage interaction with the filters. The text and navigation filters were still overlooked
+                    creating
+                    the conclusion of the site looking broken. <strong>Our team focused on improving the navigation
+                        design
+                        and steps in order to create a more seamless and intuitive navigation experience.</strong>
+            </section>
+            <section class="text">
+                <h2>The Problem</h2>
+                <p>Faculty struggle to locate their end-of-course survey results using current navigation, leaving many
+                    teachers unsure of what they can improve on and how they are succeeding. </p>
+            </section>
+            <section class="image">
+                <img src="images/endofcoursedash/image" alt="End of course dashboard image">
+            </section>
+            <section class="quote">
+                <h1>You may think, “Wait! Doesn’t the red text tip them off that they have to enter in certain
+                    information?”</h1>
+                <h3>That’s what many of the developers thought, yet faculty still jumped to the conclusion that their
+                    site was broken because of the hyphens put in place before selecting information. That’s where our
+                    team comes in.</h3>
+            </section>
+            <section class="text">
+                <h2>Goals</h2>
+                <ol>
+                    <li>Help faculty view their results by making the navigation more intuitive.</li>
+                    <li>Create an opportunity to select multiple sections of a class at once.</li>
+                </ol>
+            </section>
+            <section class="scenarios-combined">
+                <h2>Hypothesis</h2>
+                <p>If we take away the current small drop down and add another page before the details page, then
+                    display all the relevant information needed from the navigation grouped together at once, that will
+                    eliminate confusion and increase success of finding the right courses.</p>
+            </section>
+            <section class="text">
+                <h2>Solutions and Scenarios</h2>
+                <p>This scenario tested whether the users could correctly select and find the results for the section of
+                    the class we gave them. This should be the simplest task that a user would perform.</p>
+                <section class="scenario">
+                    <h4>Scenario 1: Testing the signifiers</h4>
+                    <p>If we take away the current small drop down and add another page before the details page, then
+                        display all the relevant information needed from the navigation grouped together at once, that
+                        will
+                        eliminate confusion and increase success of finding the right courses.</p>
+                    <button class="scenario-card">Full Scenario</button>
+                </section>
+                <section class="scenario">
+                    <h4>Scenario 2: Proving the Functionality</h4>
+                    <p>This scenario tested to see if the user would select multiple terms when the section we asked
+                        them to
+                        select didn’t have enough data for the term selected to show results. </p>
+                    <button class="scenario-card">Full Scenario</button>
+                </section>
+            </section>
+            <section class="text">
+                <p>At this point, our group split into 3 teams so we could create and test multiple solutions.
+                    <br><br>
+                    There were about 4 of us to a group and we all chose a way that would provide a solution to the main
+                    problem.
+                </p>
+            </section>
+            <section class="snap-carousel">
+                <div class="carousel-card">
+                    <img src="images/most_wanted/hyper_focus.png" alt="Hyper Focus Solution">
+                    <h3>Solution 1: Hyper Focus</h3>
+                    <p>The hyper focus design focused on spotlighting each task in the order it needed to be completed,
+                        graying everything else out to avoid any unnecessary distractions.</p>
+                </div>
+                <div class="carousel-card">
+                    <img src="images/most_wanted/cards.png" alt="Cards Solution">
+                    <h3>Solution 2: Cards</h3>
+                    <p>This design focused on displaying all the needed information in cards to provide a simple and
+                        obvious selecting experience.</p>
+                </div>
+                <div class="carousel-card">
+                    <img src="images/most_wanted/checklist.png" alt="Checklist Solution">
+                    <h3>Solution 3: Checklist</h3>
+                    <p>Check boxes keep with the placement of the original navigation, but use many more signifiers with
+                        color to prompt action, as well as take up more space as to provide more focus.</p>
+                </div>
+            </section>
+            <section class="prototype">
+                <h2>Prototype Round 1: Cards</h2>
+                <p>Our team was responsible for creating and testing the card design. This solution should allow the
+                    users to easily select classes and select multiple semesters if the data cannot be presented.</p>
+                <img src="images/eoc_dashboard/image" alt="first prototype">
+                <ul>
+                    <li>Clearly states class and section.</li>
+                    <li>Gives faculty the option to select multiple courses.</li>
+                    <li>Gives the users an opportunity to select other semesters to see survey results.</li>
+                    <li>Allows faculty to see and select other past semester results.</li>
+                </ul>
+            </section>
+            <section class="flow">
+                <img src="images/eoc_dashboard/flow" alt="flow">
+            </section>
+            <section class="usability-testing">
+                <h2>Usability Testing: Round 1</h2>
+                <img src="images/eoc_dashboard/image" alt="usability-testing 1 image">
+                <h4>Overview</h4>
+                <p>We did usability testing to understand where faculty currently try to locate courses and where
+                    breakdowns occur in the navigation flow.</p>
+                <ul>
+                    <li>2 Scenarios</li>
+                    <li>5 Users Tested</li>
+                </ul>
+                <h4>Takeaways</h4>
+                <img src="images/eoc_dashboard/image" alt="usability-testing 1 image">
+                <ul>
+                    <p><strong>Issue:</strong>Users found this difficult to read.<br><strong>Needed Change:</strong>Add
+                        greater text contrast.</p>
+                    <p><strong>Benefit:</strong>Users found the color palette calming and pleasant.</p>
+                    <p><strong>Issue:</strong>Many users did not read the rest of the text after reading, “Cannot
+                        Display Data.”<br><strong>Needed Change: </strong>Change wording of “Cannot Display Data.”</p>
+                    <p><strong>Issue:</strong>Users skipped this step of selecting multiple selectors, most likely
+                        because they didn’t know they could check the boxes.<br><strong>Needed Change: </strong>Create
+                        clear labeling.<br><strong>Needed Change: </strong>Style “Select Multiple Courses” button.</p>
+                </ul>
+                <h4>Revisions: Usability Testing Round 1</h4>
+                <p>The increased contrast, clearer labeling, and button coloring all help to create a clearer and easier
+                    navigation, allowing faculty to access their past sections and conveniently view their feedback.
+                </p>
+                <img src="images/eoc_dashboard/image" alt="usability-testing 1 image">
+                <ul>
+                    <li>Colored to look more like a button.</li>
+                    <li>Greater text contrast.</li>
+                    <li>Renamed popup.</li>
+                </ul>
+            </section>
+            <section class="text">
+                <h2>Next Steps</h2>
+                <p>Even though we had a clear and functioning prototype that worked for users, we had a meeting with the
+                    developers and learned that the technology had some serious limitations.
+                    <br><br>
+                    We went back to our solution, creating new ideas that would fit within the software parameters. We
+                    used the same scenario when performing our second round of usability testing.
+                </p>
+            </section>
+            <section class="roadblock">
+                <h1>Caution: Roadblock</h1>
+            </section>
+            <section class="quotes">
+                <h2>Power BI Limitations</h2>
+                <h3>“If nothing is selected, everything is selected.”</h3>
+                <h3>“Color layers are either there permanently or clickable.”</h3>
+                <h3>“Power BI is not made to beautifully display data.”</h3>
+                <p>- Michael Hill, Data Analyst for BYU-Idaho</p>
+            </section>
+            <section class="text">
+                <ul>
+                    <ol>We reported our findings and showed our relatively successful solution to the development team
+                        and we were met with many complications.</ol>
+                    <ol>Power BI has many limitations both visually and functionally. This meant that our card design
+                        could not be implemented, and we would have to find another solution. </ol>
+                    <ol>Go back to the drawing board and design within the limits of the software.</ol>
+                </ul>
+            </section>
+            <section class="hypothesis">
+                <h2>Hypothesis</h2>
+                <p>If we enlarge the drop down options on the dashboard, and eliminate distractions below by moving the
+                    full detailed information to another page, then users will easily know to select the appropriate
+                    information on the drop down and subsequently move to the next page.</p>
+            </section>
+            <section class="prototype">
+                <h2>Prototype Round 2: Enlarged Navigation</h2>
+                <p>Our team went back and enlarged the navigation, as well as separating the details page and the
+                    navigation page, so the navigation is the only thing for the users to look at. We also provided the
+                    overview so the user can get a sneak peak of the class statistics. Since drop downs were a function
+                    of the original design, we decided that it would be safe enough to test, while hopefully adhering to
+                    the limitations of Power BI.</p>
+                <img src="images/eoc_dashboard/image" alt="second prototype">
+            </section>
+            <section class="flow">
+                <img src="images/eoc_dashboard/flow" alt="second flow">
+            </section>
+            <section class="usability-testing">
+                <h2>Usability Testing: Round 2, Scenario 1
+                </h2>
+                <img src="images/eoc_dashboard/image" alt="usability-testing 2 image">
+                <h4>Overview</h4>
+                <p>Did our solution create enough of a positive difference to develop and test the second scenario?</p>
+                <ul>
+                    <li>Scenario 1</li>
+                    <li>6 Users Tested</li>
+                </ul>
+                <img src="images/eoc_dashboard/image" alt="usability-testing 2 image">
+                <p>caption: Student Testing Dropdown Navigation Prototype</p>
+                <h4>Review</h4>
+                <img src="images/eoc_dahsboard/image" alt="usability-testing 2 image 2">
+                <ul>
+                    <li>Users had no trouble focusing on the navigation.</li>
+                    <li>Many users stared at this for a while, thinking it contained all the information instead of
+                        clicking “View Results.”</li>
+                </ul>
+                <h4>Insights</h4>
+                <ul>
+                    <p><strong>Quick Completion</strong>All of the users finished the test within 3 minutes, completing
+                        it much faster than the 10 minutes the scenario had previously estimated.</p>
+                    <p><strong>Intuitive Flow</strong>The users had no problem understanding what they needed to check
+                        to get to the next step.</p>
+                    <p><strong>Issue: Stopped At Summary</strong>Some people thought section summary below was the
+                        entire information, neglecting the button that would give them more details and take them to the
+                        next page.</p>
+                    <p><strong>Issue: Dropdown Prototype Errors</strong>Many people paused in confusion from our
+                        prototyping errors with the drop down feature in the navigation.</p>
+                    <p><strong>PowerBI Question: </strong>Power BI Question
+                        How does the drop down requirements for Power BI work? Do you have to select term, department,
+                        course, and section in order, or once you have that all selected, can you go back to term and
+                        select a different term and still get the result?</p>
+                </ul>
+            </section>
+            <section class="usability-testing">
+                <h2>Usability Testing: Round 2, Scenario 2
+                </h2>
+                <img src="images/eoc_dashboard/image" alt="usability-testing 3 image">
+                <h4>Overview</h4>
+                <p>While we waited for a chance to report our findings for the first scenario, we made improvements and
+                    created a solution for the second scenario so we could get more feedback.</p>
+                <ul>
+                    <li>Scenario 1</li>
+                    <li>6 Users Tested</li>
+                </ul>
+                <img src="images/eoc_dashboard/image" alt="usability-testing 2 image">
+                <p>caption: Student Testing Enlarged Navigation Prototype</p>
+                <h4>Flow</h4>
+                <img src="images/eoc_dahsboard/image" alt="flow 2 or 3, not exactly sure">
+                <h4>Review</h4>
+                <img src="images/eoc_dahsboard/image" alt="usability-testing 2 image 2">
+                <ul>
+                    <li>The actual selection of multiple semesters seemed to be fairly fast and easy.</li>
+                    <li>One or two users believed this button was broken, despite our explanation to the left.</li>
+                </ul>
+                <h4>Insights</h4>
+                <ul>
+                    <p><strong>Quick and Simple</strong>This scenario did not take the users long to complete, and they
+                        were not stuck on any one thing for more than two minutes.</p>
+                    <p><strong>Easy Selection</strong>Checkboxes and flow were intuitive and easy to use.</p>
+                    <p><strong>Issue: Didn't Read</strong>Lots of people didn’t read our message and employed trial and
+                        error until they got the result they wanted.</p>
+                    <p><strong>Issue: Confusing Wording</strong>Some people became confused by our scenario wording,
+                        since it doesn’t ask for people to select one specific semester.</p>
+                </ul>
+            </section>
+            <section class="text">
+                <h2>Next Steps</h2>
+                <p>Our first move will be to report our findings and propose our solution to see if it is technically
+                    possible before designing any more variations.
+                    <br><br>In our report, we will ask about the limitations of check boxes in PowerBI, as well as
+                    explore what
+                    signals (like colors, movement, etc.) can be used to alert people once they have selected a checkbox
+                    to help us see if we can implement a more effective message formatting for scenario 2.
+                </p>
+            </section>
+            <section class="text">
+                <h2>Narrow and Refine</h2>
+                <ol>
+                    <li>After reviewing with other groups we discovered we all had similar solution that were within
+                        building parameters.</li>
+                    <li>The developers shared their own model and we decided to work off of their design, which we knew
+                        worked with the system absolutely.</li>
+                    <li>After getting that confirmation, we refined our model based on their solution and prepared it
+                        for usability testing. </li>
+                </ol>
+                <p>We were told to drop the second scenario, as the developers and team was not sure of how often it
+                    would come up and if building the functionality was even possible.</p>
+                <img src="images/eoc_dashboard/image" alt="dropped scenario image">
+                <ul>
+                    <li>
+                        This table provides scrolling which makes it universal no matter how many classes a professor
+                        has.
+                    </li>
+                    <li>
+                        Gives a visual hint to users that there is more information to be displayed.
+                    </li>
+                </ul>
+                <h4>Flow</h4>
+                <img src="images/eoc_dashboard/flow" alt="flow">
+            </section>
+            <section class="usability-testing">
+                <h2>Usability Testing: Round 3</h2>
+                <img src="images/eoc_dashboard/image" alt="usability-testing 3 image">
+                <h4>Overview</h4>
+                <p>Focusing on the first scenario alone, we discovered that we had much success in the flow of this new
+                    table/summary navigation prototype.</p>
+                <ul>
+                    <li>Scenario 1</li>
+                    <li>5 Users Tested</li>
+                </ul>
+                <img src="images/eoc_dashboard/image" alt="usability-testing 2 image">
+                <p>caption: Student Testing Table Navigation Prototype</p>
+                <h4>Review</h4>
+                <img src="images/eoc_dahsboard/image" alt="usability-testing 2 image 2">
+                <ul>
+                    <li>Every user we tested was able to quickly move from one step to the next.</li>
+                    <li>One user felt the terms looked too similar to quickly distinguish between them.</li>
+                </ul>
+                <h4>Insights</h4>
+                <ul>
+                    <p><strong>Successful Scenario</strong>From the user testing results, the flow in this prototype
+                        accomplished exactly what we had hoped for.</p>
+                    <p><strong>Issue: No Distinguishing Factor:</strong>Because the entire table looked the same, it
+                        made it slightly difficult to tell terms apart on first glance.</p>
+                </ul>
+            </section>
+            <section class="text">
+                <h2>Next Steps</h2>
+                <p>Since we know this will physically function 100% in Power BI, our next steps will be refining and
+                    furthering the prototype:</p>
+                <ol>
+                    <li>Add BYU-Idaho term icons next to the terms (leaf, snowflake, and plant) to quickly distinguish
+                        terms from one another.</li>
+                    <li>Do user testing with faculty members to ensure that our prototype functions as intended for the
+                        target audience.</li>
+                    <li>Explore a solution for the second scenario. </li>
+                </ol>
+            </section>
+            <section class="text-container">
+                <h2>Thank You!</h2>
+            </section>
+        </section>
+    </main>
+    <footer>
+        <img class="logo" src="images/cyan-logo.png" alt="Portfolio Logo">
+        <p>Portfolio &copy; 2026 - Katelyn Wardell</p>
+        <p><a href="Katelyn Wardell Resume.pdf">Resume</a></p>
+        <p><a href="contactus.html">Contact</a></p>
+        <div class="social">
+            <a href="https://www.linkedin.com/in/katelyn-e-wardell/" class="fa fa-linkedin"></a>
+            </a>
+        </div>
+    </footer>
+</body>
+
+</html>

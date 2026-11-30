@@ -33,7 +33,7 @@
     .overviewtext {
         display: flex;
         margin: auto;
-        margin-block: var(--spacing-2xl);
+        margin-block: var(--spacing-xl);
     }
 
     .clientanddisciplines {

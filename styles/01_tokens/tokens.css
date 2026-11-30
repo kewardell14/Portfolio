@@ -11,6 +11,7 @@
     --color-text: #111111;
     --color-primary: #00aeef;
     --color-secondary: white;
+    --color-heading: #111111;
 
     /* Semantic Colors */
     --color-success: #2e7d32;
@@ -56,8 +57,7 @@
 
     /* Maximum widths for different types of content */
     --content-text-max: 42rem;
-    --content-wide-max: 90rem;
-
+    --content-wide-max: 70rem;
 
 
 

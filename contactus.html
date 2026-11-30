@@ -36,8 +36,6 @@
 
         <!-- Original nav kept for desktop -->
         <nav>
-            <a href="index.html">Home</a>
-
             <div class="dropdown">
                 <button class="dropbtn">Branding</button>
                 <div class="dropdown-content">
@@ -107,29 +105,30 @@
     <!-- Dark overlay -->
     <div id="menu-overlay"></div>
 
-    <main>
-        <div id="contact-form">
-            <!--Collect their first name, last name, email, phone number, gender, subscribe, updates, dropdown music genre, and submit-->
-            <h1>Contact Me</h1>
-            <!--<h4>You can also email me directly at kewardell14@gmail.com (let's be honest, you'd prefer this option
-                anyway!)
-            </h4>-->
-            <form onsubmit="handleSubmit(event)">
-                <div id="name">
-                    <div id="firstname">
-                        <label for="firstName">Name: </label>
-                        <input type="text" placeholder="Please enter both first and last, I know several Johns."
-                            id="firstName" name="firstName" required>
-                        <br><br>
-                        <label for="email">Email: </label>
-                        <input type="email" id="email" name="email" required>
+    <main class="project-page">
+        <section class="project-work">
+            <div id="contact-form">
+                <!--Collect their first name, last name, email, phone number, gender, subscribe, updates, dropdown music genre, and submit-->
+                <h1>Let's Talk!</h1>
+                <p>Have a project, opportunity, or question? I'd love to hear from you.</p>
+                <p>Prefer email? You can reach me at katelynwardell.design@gmail.com</p>
+                <form onsubmit="handleSubmit(event)">
+                    <div id="name">
+                        <div id="firstname">
+                            <label for="firstName">Name: </label>
+                            <input type="text" placeholder="Please enter both first and last, I know several Johns."
+                                id="firstName" name="firstName" required>
+                            <br><br>
+                            <label for="email">Email: </label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <label for="subject">Subject:<br></label>
+                        <textarea id="subject" name="subject" placeholder="Let's Talk About Design.."></textarea>
                     </div>
-                    <label for="subject">Subject:<br></label>
-                    <textarea id="subject" name="subject" placeholder="Let's Talk About Design.."></textarea>
-                </div>
-                <button type="submit">Submit Form</button>
-            </form>
-        </div>
+                    <button type="submit">Submit Form</button>
+                </form>
+            </div>
+        </section>
     </main>
     <footer>
         <img class="logo" src="images/cyan-logo.png" alt="Portfolio Logo">

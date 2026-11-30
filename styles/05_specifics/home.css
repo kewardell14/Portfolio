@@ -33,6 +33,11 @@
         display: block;
         /* removes inline spacing issues */
     }
+
+    /*&:hover {
+        border-top-left-radius: 50%;
+        border-top-right-radius: 50%;
+    }*/
 }
 
 .grid-item:hover {
