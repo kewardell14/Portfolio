@@ -20,7 +20,8 @@
 }
 
 /* Text */
-.content {
+.content,
+.cs-text {
     --placement: var(--text-placement);
 
     width: min(100%, var(--content-text-max));
