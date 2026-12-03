@@ -1,6 +1,16 @@
 /*@layer tokens {*/
 :root {
     /* Colors */
+    --brand-color-one: color-mix(in srgb, #FC8555 50%, black 50%);
+    --brand-color-two: #FC6856;
+    --brand-color-three: #FCA256;
+    --brand-color-four: color-mix(in srgb, #FC567C 90%, black 10%);
+    --brand-color-five: color-mix(in srgb, #FCBD56 70%, white 30%);
+
+
+
+
+
 
     /* My personal brand color */
     /* Possible brand color: #0077ff */
@@ -9,7 +19,7 @@
     /* Colors for Theme*/
     --color-background: #ffffff;
     --color-text: #111111;
-    --color-primary: #00aeef;
+    --color-primary: var(--color-brand);
     --color-secondary: white;
     --color-heading: #111111;
 
