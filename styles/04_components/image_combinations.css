@@ -23,14 +23,12 @@
     /* Ensures consistent spacing between images */
 
     /* Define the columns: Left is wider (2 parts), Right is narrower (1 part) */
-    /*grid-template-columns: 2;
-        grid-template-rows: 2fr 1fr;*/
 
     /* The Layout Map */
     grid-template-areas:
         "hero hero other"
         "hero hero detail";
-    aspect-ratio: 16 / 9;
+    /*aspect-ratio: 16 / 9; */
     gap: var(--spacing-sm);
     /* Adds space above/below the grid */
 

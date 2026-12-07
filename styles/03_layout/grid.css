@@ -75,6 +75,7 @@
 .brand-guide,
 .poster-mockup,
 .onliness-statement,
-.detail-shot {
+.detail-shot,
+.storyboard {
     --placement: var(--full-width-placement);
 }
