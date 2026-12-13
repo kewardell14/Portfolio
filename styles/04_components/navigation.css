@@ -12,9 +12,10 @@ nav {
     object-fit: cover;
     height: 100%;
 
+
     a {
         text-align: center;
-        color: white;
+        color: var(--color-link);
         padding: var(--spacing-md);
         /* This adds space around the links, so the hover is more visually interesting. It doesn't work as well if it is directly applied to the hover. */
         text-decoration: none;
@@ -25,8 +26,8 @@ nav {
 
 
         &:hover {
-            background-color: white;
-            color: var(--color-brand);
+            background-color: var(--color-link);
+            color: var(--color-background);
         }
     }
 
@@ -42,8 +43,8 @@ nav {
 
         /* Style The Dropdown Button */
         .dropbtn {
-            background-color: var(--color-brand);
-            color: white;
+            background-color: var(--color-background);
+            color: var(--color-link);
             font-weight: 700;
             padding: var(--spacing-md);
             font-size: 16px;
@@ -55,14 +56,14 @@ nav {
         .dropdown-content {
             display: none;
             position: absolute;
-            background-color: #f9f9f9;
+            background-color: var(--color-link);
             min-width: 160px;
             box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
             z-index: 1;
 
             /* Links inside the dropdown */
             a {
-                color: var(--color-brand);
+                color: var(--color-background);
                 padding: 12px 16px;
                 text-decoration: none;
                 display: block;
@@ -73,7 +74,7 @@ nav {
 
             /* Change color of dropdown links on hover */
             a:hover {
-                background-color: rgb(214, 234, 255);
+                background-color: rgb(225, 240, 255);
                 color: var(--color-brand);
             }
         }
@@ -89,8 +90,8 @@ nav {
 
 /* Change the background color of the dropdown button when the dropdown content is shown */
 .dropdown:hover .dropbtn {
-    background-color: white;
-    color: var(--color-brand);
+    background-color: var(--color-background);
+    color: var(--color-link);
 }
 
 
@@ -101,7 +102,7 @@ nav {
     font-size: 28px;
     background: none;
     border: none;
-    color: white;
+    color: var(--color-link);
     cursor: pointer;
     justify-self: end;
     margin-right: var(--spacing-xl);
@@ -112,6 +113,7 @@ nav {
 @media screen and (min-width: 768px) {
     #menu-btn {
         z-index: -1;
+        display: none;
     }
 }
 
@@ -132,7 +134,7 @@ nav {
 }
 
 #side-menu a {
-    color: white;
+    color: var(--color-background);
     padding: var(--spacing-md);
     text-decoration: none;
     font-family: "itc-avant-garde-gothic-pro", sans-serif;
@@ -185,7 +187,7 @@ nav {
 .category-btn {
     background: none;
     border: none;
-    color: white;
+    color: var(--color-background);
     font-weight: 700;
     padding: var(--spacing-md);
     padding-block: var(--spacing-lg);
@@ -208,7 +210,7 @@ nav {
 }
 
 .category-links a {
-    color: var(--color-brand) !important;
+    color: var(--color-background);
     font-weight: 500;
     padding: 5px 0;
 }
@@ -216,5 +218,5 @@ nav {
 /* Show links when open */
 .menu-category.open .category-links {
     display: flex;
-    background-color: white;
+    background-color: var(--color-link);
 }

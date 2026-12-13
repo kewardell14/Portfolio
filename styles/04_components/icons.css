@@ -1,0 +1,11 @@
+.svg {
+    display: inline;
+
+}
+
+.icon {
+    width: 3em;
+    height: 3em;
+    fill: none;
+    stroke: currentColor;
+}
