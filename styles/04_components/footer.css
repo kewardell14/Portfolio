@@ -35,11 +35,49 @@ footer {
 }
 
 .social {
-    /*display: flex;
-            justify-content: center;
-            gap: var(--space-md);*/
     /* This is ChatGPT's suggestion */
+    width: 40px;
     height: auto;
+}
+
+
+
+/*footer {
+    color: var(--color-brand);
+    margin-top: var(--spacing-xl);
+    padding: 10px 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    font-family: "Lora", Verdana, Geneva, Tahoma, sans-serif;
+    align-items: center;
+
+    a {
+        text-decoration: none;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+
+    p {
+        font-size: 1em;
+        margin: 20px;
+    }
+
+    .logo {
+        width: 250px;
+    }
+
+
+    @media (min-width: 768px) {
+        flex-direction: row;
+    }
+}
+
+.social {
+    height: auto;
+    display: inline;
 }
 
 .fa {
@@ -53,3 +91,4 @@ footer {
     color: white;
     margin-right: 20px;
 }
+    */
