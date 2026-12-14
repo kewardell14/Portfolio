@@ -53,16 +53,6 @@
                 </div>
             </div>
 
-            <div class="dropdown">
-                <button class="dropbtn">UX/UI</button>
-                <div class="dropdown-content">
-                    <a href="https://katelynwardellportfolio.framer.website/facultyhub" targt="_blank">Faculty Hub</a>
-                    <a href="https://katelynwardellportfolio.framer.website/endofcoursesurvey" target="_blank">Faculty
-                        EOC Dashboard</a>
-                    <a href="https://katelynwardellportfolio.framer.website/mother3" target="_blank">Mother 3</a>
-                </div>
-            </div>
-
             <!-- Motion -->
             <div class="dropdown">
                 <button class="dropbtn">Motion</button>
@@ -72,9 +62,16 @@
                 </div>
             </div>
 
-            <a href="about.html">About</a>
+            <div class="dropdown">
+                <button class="dropbtn">UX/UI</button>
+                <div class="dropdown-content">
+                    <a href="https://katelynwardellportfolio.framer.website/facultyhub" targt="_blank">Faculty Hub</a>
+                    <a href="https://katelynwardellportfolio.framer.website/endofcoursesurvey" target="_blank">Faculty
+                        EOC Dashboard</a>
+                </div>
+            </div>
 
-            <a href="Katelyn Wardell Resume.pdf">Resume</a>
+            <a href="about.html">About</a>
         </nav>
 
         <!-- Menu button for mobile -->
@@ -133,22 +130,27 @@
             <div id="contact-form">
                 <!--Collect their first name, last name, email, phone number, gender, subscribe, updates, dropdown music genre, and submit-->
                 <h1>Let's Talk!</h1>
-                <p>Have a project, opportunity, or question? I'd love to hear from you.</p>
-                <p>Prefer email? You can reach me at katelynwardell.design@gmail.com</p>
+                <p>Have a project, opportunity, or question? I'd love to hear from you.<br>Prefer email? You can reach
+                    me at katelynwardell.design@gmail.com</p>
                 <form onsubmit="handleSubmit(event)">
-                    <div id="name">
-                        <div id="firstname">
-                            <label for="firstName">Name: </label>
-                            <input type="text" placeholder="Please enter both first and last, I know several Johns."
-                                id="firstName" name="firstName" required>
-                            <br><br>
-                            <label for="email">Email: </label>
-                            <input type="email" id="email" name="email" required>
+                    <div class="questions">
+                        <div class="name-and-email">
+                            <div class="name">
+                                <label for="firstName">Name: </label>
+                                <input type="text" placeholder="Please enter both first and last, I know several Johns."
+                                    id="firstName" name="firstName" required>
+                            </div>
+                            <div class="email">
+                                <label for="email">Email: </label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
                         </div>
-                        <label for="subject">Subject:<br></label>
-                        <textarea id="subject" name="subject" placeholder="Let's Talk About Design.."></textarea>
+                        <div class="subject">
+                            <label for="subject">Subject:<br></label>
+                            <textarea id="subject" name="subject" placeholder="Let's Talk About Design.."></textarea>
+                        </div>
                     </div>
-                    <button type="submit">Submit Form</button>
+                    <button class="form-button" type="submit">Submit Form</button>
                 </form>
             </div>
         </section>
@@ -159,9 +161,13 @@
         <p><a href="Katelyn Wardell Resume.pdf">Resume</a></p>
         <p><a href="contactus.html">Contact</a></p>
         <div class="social">
-            <a href="https://www.linkedin.com/in/katelyn-e-wardell/" class="fa fa-linkedin"></a>
+            <a href="https://www.linkedin.com/in/katelyn-e-wardell/"><img src="images/linkedin-icon.png"></a>
             </a>
         </div>
+        <!--<div class="social">
+                <a href="https://www.linkedin.com/in/katelyn-e-wardell/" class="fa fa-linkedin"></a>
+                </a>
+            </div>-->
     </footer>
 </body>
 

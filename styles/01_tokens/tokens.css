@@ -34,9 +34,9 @@
     --color-link: var(--color-primary);
     --color-link-hover: color-mix(in srgb, var(--color-link) 50%, black 50%);
 
-    --button-primary: var(--color-primary);
-    --button-primary-hover: color-mix(in srgb, var(--button-primary) 70%, black 30%);
-    --button-focus: #005fcc;
+    --color-button-primary: var(--color-primary);
+    --color-button-primary-hover: color-mix(in srgb, var(--button-primary) 70%, black 30%);
+    --color-button-focus: #005fcc;
 
     /* Base unit */
     --base-unit: 1rem;
